@@ -1,0 +1,8 @@
+{
+  "name": "چت بات هوشمند جمینی",
+  "description": "یک پلتفرم چت بات پیشرفته با قابلیت سفارشی سازی کامل، چت صوتی و تصویری، جستجو در وب و مدیریت تاریخچه. ساخته شده با React و Gemini API.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
